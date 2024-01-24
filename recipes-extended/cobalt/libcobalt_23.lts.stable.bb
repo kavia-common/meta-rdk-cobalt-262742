@@ -21,6 +21,9 @@ SRC_URI += "file://23/0001-Include-RDK-platforms.patch"
 SRC_URI_append_rpi = " file://0005-changes-for-wayland.patch"
 SRC_URI += "file://0006-backspace-to-esc.patch;patchdir=${WORKDIR}/starboard"
 
+# This patch does not apply to this version of cobalt
+SRC_URI_remove = " file://0001-wayland-changes-cobalt23.patch"
+
 PR = "4"
 SRCREV_cobalt = "23.lts.${PR}"
 SRCREV_starboard = "${STARBOARD_SRCREV}"
