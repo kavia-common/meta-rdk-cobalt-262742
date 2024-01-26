@@ -5,8 +5,8 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=256a42cf309d3ab8e25f221ae777f5cb"
 inherit cmake pkgconfig
 
 SRC_URI = "git://code.rdkcentral.com/r/rdk/components/generic/cobalt-launcher;protocol=https;branch=master"
-# Jan 30, 2023
-SRCREV = "7e42269ea95d93ec9ce71efa2938b7d51dbb4bbe"
+# Jan 26, 2024
+SRCREV = "7c7c6f33a561acac97414c7f2e4db843f6698d2c"
 
 S = "${WORKDIR}/git"
 
